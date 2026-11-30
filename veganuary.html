@@ -281,6 +281,32 @@ footer{border-top:1px solid var(--white-border);margin-top:70px;padding:36px 0 5
     <p class="copyright">&copy; 2026 VeraFuel. Not medical advice, for anything clinical, a GP or dietitian is the right next step.</p>
   </div>
 </footer>
+<script>
+(function () {
+  // An offer code's free month starts when it is redeemed, not on a date we
+  // choose, so a December claim burns most of the offer before Veganuary
+  // begins. Until 1 January the button explains that instead of redeeming.
+  var OPENS = Date.UTC(2027, 0, 1);        // London is UTC in January
+  if (Date.now() >= OPENS) return;         // from 1 Jan, leave the page alone
 
+  var links = document.querySelectorAll('a[href*="apps.apple.com/redeem"]');
+  Array.prototype.forEach.call(links, function (a) {
+    a.removeAttribute('href');
+    a.setAttribute('role', 'button');
+    a.setAttribute('aria-disabled', 'true');
+    a.textContent = 'Opens 1 January';
+    a.style.opacity = '0.55';
+    a.style.cursor = 'default';
+    a.style.pointerEvents = 'none';
+
+    var note = document.createElement('p');
+    note.style.cssText = 'margin:12px auto 0;max-width:34em;font-size:0.95rem;line-height:1.5;opacity:0.85';
+    note.innerHTML = '<strong>Claim it on 1 January.</strong> Your free month starts the moment '
+      + 'you claim it, so claiming now would use up December. Come back on New Year\'s Day '
+      + 'and you are covered for the whole of Veganuary.';
+    if (a.parentNode) a.parentNode.insertBefore(note, a.nextSibling);
+  });
+})();
+</script>
 </body>
 </html>
