@@ -94,7 +94,11 @@
         "Plant-based iron absorption estimate",
         "Recovery and readiness score",
         "Monthly coach assessment",
-        "Apple Health sync for sleep, weight and workouts"
+        "Apple Health sync for sleep, weight and workouts",
+        "Weekly meal plan with a shopping list",
+        "Coach that rebalances your week after a big day",
+        "Eating out logging for popular UK chains",
+        "Home Screen and Lock Screen widgets"
       ],
       "screenshot": [
         "https://verafuel.app/assets/assets/morning-briefing.webp",
@@ -102,7 +106,10 @@
         "https://verafuel.app/assets/assets/nutrient-score.webp",
         "https://verafuel.app/assets/assets/iron-absorption.webp",
         "https://verafuel.app/assets/assets/weekly-progress.webp",
-        "https://verafuel.app/assets/assets/body-composition.webp"
+        "https://verafuel.app/assets/assets/body-composition.webp",
+        "https://verafuel.app/assets/assets/weekly-review.webp",
+        "https://verafuel.app/assets/assets/meal-plan.webp",
+        "https://verafuel.app/assets/assets/coach-rebalance.webp"
       ],
       "offers": {
         "@type": "Offer",
@@ -175,6 +182,22 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "VeraFuel was created by Simon Northcott, a sports nutrition coach with an MSc in Food Science and a Level 4 Elite Sports Nutrition qualification. He has been plant-based for nine years and trains six days a week."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I log a meal when I eat out?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Tap Eaten out? on the Log page and pick a dish from a popular UK chain, or estimate the meal if it is not listed. The rest of your day adjusts around it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a VeraFuel widget?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Add the VeraFuel widget to your Home Screen or Lock Screen to see the calories you have left, your protein and carbs, and anything new from your coach, without opening the app."
           }
         },
         {
@@ -473,7 +496,7 @@
       </div>
       <span class="hero-vert">FUEL &middot; TRAIN &middot; RECOVER</span>
       <div class="hero-card">
-        <img src="assets/assets/hero-coach-card.webp" alt="VeraFuel's coach assessment card" width="440" height="429" decoding="async">
+        <img src="assets/assets/hero-coach-card.webp" alt="VeraFuel's nutrient score card, scoring 97 out of 100" width="440" height="429" decoding="async">
       </div>
     </div>
   </div>
@@ -503,50 +526,66 @@
     <div class="showcase-head reveal">
       <span class="eyebrow">The Details</span>
       <h2>Real support. Where it matters.</h2>
-      <p>Seven real screens from the app, not a mockup.</p>
+      <p>Nine real screens from the app, not a mockup.</p>
     </div>
     <div class="showcase-row">
-      <div class="showcase-card reveal" style="transition-delay:.02s">
+      <div class="showcase-card reveal" style="transition-delay:0.02s">
         <div class="showcase-frame">
-          <img src="assets/assets/morning-briefing.webp" alt="VeraFuel's morning briefing, showing today's carb and protein targets and training fuel" width="440" height="887" loading="lazy" decoding="async">
+          <img src="assets/assets/morning-briefing.webp" alt="VeraFuel's morning briefing on a hard training day, with carb and protein targets and today's calories underneath" width="440" height="887" loading="lazy" decoding="async">
         </div>
         <h3>Today</h3>
         <p class="showcase-sub">Personalised daily nutrition coaching</p>
         <p>A daily briefing built from what you actually did yesterday, not a generic plan.</p>
       </div>
-      <div class="showcase-card reveal" style="transition-delay:.08s">
+      <div class="showcase-card reveal" style="transition-delay:0.08s">
         <div class="showcase-frame">
-          <img src="assets/assets/food-log.webp" alt="VeraFuel's food logging screen, search, scan or add a meal" width="440" height="887" loading="lazy" decoding="async">
+          <img src="assets/assets/coach-rebalance.webp" alt="VeraFuel's coach offering to even out a 650 kcal day over the next three days, matched to each day's training" width="440" height="887" loading="lazy" decoding="async">
+        </div>
+        <h3>Coach</h3>
+        <p class="showcase-sub">One big day doesn't undo a week</p>
+        <p>Went over yesterday? Your coach spreads it gently across the next few days, matched to your training, and only if you say yes.</p>
+      </div>
+      <div class="showcase-card reveal" style="transition-delay:0.14s">
+        <div class="showcase-frame">
+          <img src="assets/assets/food-log.webp" alt="VeraFuel's Log page, with add food, log a workout, the eating out option and today's fuel target" width="440" height="887" loading="lazy" decoding="async">
         </div>
         <h3>Log</h3>
         <p class="showcase-sub">Fast food and nutrition tracking</p>
-        <p>Search, scan, or paste a list of ingredients. Save any meal you have logged and reuse it in a tap.</p>
+        <p>Search, scan, or paste a list of ingredients. Repeat yesterday's breakfast in a tap, or pick a chain dish when you eat out.</p>
       </div>
-      <div class="showcase-card reveal" style="transition-delay:.14s">
+      <div class="showcase-card reveal" style="transition-delay:0.20s">
         <div class="showcase-frame">
-          <img src="assets/assets/nutrient-score.webp" alt="VeraFuel's nutrient score screen, showing a 97 score and a leucine gap breakdown" width="440" height="887" loading="lazy" decoding="async">
+          <img src="assets/assets/meal-plan.webp" alt="VeraFuel's weekly meal plan, showing a week of 28 meals with shop, cook and swap options" width="440" height="887" loading="lazy" decoding="async">
+        </div>
+        <h3>Plan</h3>
+        <p class="showcase-sub">A week of meals built for your training</p>
+        <p>Seven days of plant-based meals sized to each session, with a shopping list, cooking notes and easy swaps.</p>
+      </div>
+      <div class="showcase-card reveal" style="transition-delay:0.26s">
+        <div class="showcase-frame">
+          <img src="assets/assets/nutrient-score.webp" alt="VeraFuel's nutrient score screen, showing a score of 97 with nine nutrients on target" width="440" height="887" loading="lazy" decoding="async">
         </div>
         <h3>Nutrients</h3>
         <p class="showcase-sub">Track more than calories</p>
         <p>A full nutrient score, not just calories, with the gaps a plant-based diet can hide.</p>
       </div>
-      <div class="showcase-card reveal" style="transition-delay:.20s">
+      <div class="showcase-card reveal" style="transition-delay:0.32s">
         <div class="showcase-frame">
-          <img src="assets/assets/iron-absorption.webp" alt="VeraFuel's iron absorption screen, showing estimated absorbed iron against the daily target" width="440" height="887" loading="lazy" decoding="async">
+          <img src="assets/assets/iron-absorption.webp" alt="VeraFuel's iron absorption screen, showing estimated absorbed iron against the daily target, meal by meal" width="440" height="887" loading="lazy" decoding="async">
         </div>
         <h3>Iron</h3>
         <p class="showcase-sub">Understand iron absorption</p>
         <p>Know what you're actually absorbing, not just what you log.</p>
       </div>
-      <div class="showcase-card reveal" style="transition-delay:.26s">
+      <div class="showcase-card reveal" style="transition-delay:0.38s">
         <div class="showcase-frame">
-          <img src="assets/assets/weekly-progress.webp" alt="VeraFuel's weekly progress screen, showing a 29-day streak and daily calories against target" width="440" height="887" loading="lazy" decoding="async">
+          <img src="assets/assets/weekly-progress.webp" alt="VeraFuel's weekly progress screen, showing a 12-day streak, the week against targets and daily calories" width="440" height="887" loading="lazy" decoding="async">
         </div>
         <h3>Weekly</h3>
         <p class="showcase-sub">See your nutrition over time</p>
         <p>Progress over a week, not a guilt trip over one day.</p>
       </div>
-      <div class="showcase-card reveal" style="transition-delay:.32s">
+      <div class="showcase-card reveal" style="transition-delay:0.44s">
         <div class="showcase-frame">
           <img src="assets/assets/body-composition.webp" alt="VeraFuel's body composition chart, showing weight, fat mass and lean mass changes over three months" width="440" height="887" loading="lazy" decoding="async">
         </div>
@@ -554,9 +593,9 @@
         <p class="showcase-sub">See what's really changing</p>
         <p>Weight, fat mass and lean mass on one chart, so you can tell building muscle from gaining fat.</p>
       </div>
-      <div class="showcase-card reveal" style="transition-delay:.38s">
+      <div class="showcase-card reveal" style="transition-delay:0.50s">
         <div class="showcase-frame">
-          <img src="assets/assets/weekly-review.webp" alt="VeraFuel's Weekly Fuel Review, showing one change to make next week, days logged, average protein and the nutrients running lowest" width="440" height="887" loading="lazy" decoding="async">
+          <img src="assets/assets/weekly-review.webp" alt="VeraFuel's Weekly Fuel Review, showing one change to make next week, days logged, average protein and the leucine mark" width="440" height="887" loading="lazy" decoding="async">
         </div>
         <h3>Review</h3>
         <p class="showcase-sub">One change for next week</p>
@@ -756,6 +795,14 @@
       <details class="faq-item">
         <summary>Who created VeraFuel?</summary>
         <p>VeraFuel was created by Simon Northcott, a sports nutrition coach with an MSc in Food Science and a Level 4 Elite Sports Nutrition qualification. He has been plant-based for nine years and trains six days a week.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Can I log a meal when I eat out?</summary>
+        <p>Yes. Tap Eaten out? on the Log page and pick a dish from a popular UK chain, or estimate the meal if it is not listed. The rest of your day adjusts around it.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Is there a VeraFuel widget?</summary>
+        <p>Yes. Add the VeraFuel widget to your Home Screen or Lock Screen to see the calories you have left, your protein and carbs, and anything new from your coach, without opening the app.</p>
       </details>
       <details class="faq-item">
         <summary>Is there an Android version?</summary>
